@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PHOTOFLASH | Premium Camera Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <a href="#mainContent" class="skip-link">Skip to content</a>
+
+    <div
+      id="cookieBanner"
+      class="cookie-banner"
+      role="dialog"
+      aria-live="polite"
+    >
+      <p>We use cookies to improve your shopping experience.</p>
+      <button id="acceptCookies" class="btn">Accept</button>
+    </div>
+
+    <header class="header">
+      <div class="logo">PHOTOFLASH</div>
+      <nav id="navLinks" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#register">Register</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-right">
+        <span class="cart-icon"><span id="cartCount">0</span> 🛒</span>
+        <div id="burger" class="burger">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+      </div>
+    </header>
+
+    <main id="mainContent">
+      <section id="home" class="page">
+        <div class="hero">
+          <div class="hero-text">
+            <h1>CAPTURE THE MOMENT</h1>
+            <p>
+              Explore our curated collection of professional digital gear,
+              vintage film cameras, and premium 35mm rolls.
+            </p>
+            <a href="#shop" class="btn">Browse Shop</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="shop" class="page categories" hidden>
+        <h2>Cameras & Equipment</h2>
+        <div class="shop-tabs">
+          <button class="tab-btn active" data-shop="all">All Items</button>
+          <button class="tab-btn" data-shop="digital">Digital</button>
+          <button class="tab-btn" data-shop="film-cameras">Film Cameras</button>
+          <button class="tab-btn" data-shop="films">Films</button>
+        </div>
+        <div class="product-list" id="productList"></div>
+      </section>
+
+      <section id="register" class="page register" hidden>
+        <div class="form-container">
+          <h2>Create Member Account</h2>
+          <form id="registerForm">
+            <input type="text" id="username" placeholder="Username" required />
+            <input
+              type="email"
+              id="email"
+              placeholder="Email Address"
+              required
+            />
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required
+              />
+              <span id="togglePassword">👁</span>
+            </div>
+            <button type="submit" class="btn">Register</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="contact" class="page contact-section" hidden>
+        <h2>Contact Us</h2>
+        <div class="card-info">
+          <h3>Support Center</h3>
+          <p>Email: support@camzone.com</p>
+          <p>Feel free to reach out for recommendations or camera support.</p>
+        </div>
+        <div id="customerPictures" class="customer-pictures">
+          <div class="container">
+            <h2>PICTURES TAKEN BY OUR CUSTOMERS</h2>
+            <div id="gallery" class="gallery"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div class="footer-logo">PHOTOFLASH</div>
+      <ul class="footer-links">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p>© 2026 PHOTOFLASH. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
